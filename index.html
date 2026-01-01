@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year Langga</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Romantic glowing background -->
+  <div class="background">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Music -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Tap screen -->
+  <div id="tapScreen">
+    <p> tuploka daw</p>
+  </div>
+
+  <main class="container hidden">
+    <h1>Happy New Year </h1>
+    <h2>My Baby ❤️</h2>
+
+    <!-- Photo slideshow -->
+    <div class="photo-container">
+      <img src="photo1.jpg" class="slide active">
+      <img src="photo2.jpg" class="slide">
+      <img src="photo3.jpg" class="slide">
+    </div>
+
+    <!-- Open letter button -->
+    <button class="open-letter" onclick="openLetter()"> 💌</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
